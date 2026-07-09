@@ -1,0 +1,15 @@
+node_modules
+dist
+dist-ssr
+.git
+.gitignore
+.dockerignore
+.vscode
+.idea
+*.log
+npm-debug.log*
+Dockerfile
+README.md
+walkthrough.md
+implementation_plan.md
+task.md
