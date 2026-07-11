@@ -1,6 +1,22 @@
 import { motion } from 'framer-motion';
-import * as BiIcons from 'react-icons/bi';
+import { 
+  BiBarChartAlt2, 
+  BiCodeAlt, 
+  BiBrain, 
+  BiShieldQuarter, 
+  BiWrench, 
+  BiCheck 
+} from 'react-icons/bi';
 import { portfolioData } from '../data/portfolioData';
+
+const iconMap: Record<string, React.ComponentType<{ size?: number }>> = {
+  BiBarChartAlt2,
+  BiCodeAlt,
+  BiBrain,
+  BiShieldQuarter,
+  BiWrench,
+  BiCheck,
+};
 
 export function Services() {
   const { services } = portfolioData;
@@ -23,11 +39,8 @@ export function Services() {
   };
 
   const renderIcon = (iconName: string) => {
-    const IconComponent = (BiIcons as any)[iconName];
-    if (IconComponent) {
-      return <IconComponent size={28} />;
-    }
-    return <BiIcons.BiCheck size={28} />;
+    const IconComponent = iconMap[iconName] || BiCheck;
+    return <IconComponent size={28} />;
   };
 
   return (

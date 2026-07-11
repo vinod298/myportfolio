@@ -15,7 +15,7 @@ export interface Project {
 
 export interface SkillCategory {
   title: string;
-  skills: { name: string; level: number }[]; // level out of 100
+  skills: string[];
 }
 
 export interface ExperienceItem {
@@ -90,7 +90,7 @@ export const portfolioData: PortfolioData = {
     linkedin: "https://linkedin.com/in/sabhavath-vinod-kumar",
     resumeUrl: "/sabhavath_vinod_kumar_resume.pdf",
     bio: "Motivated Computer Science and Data Science graduate with hands-on knowledge in full-stack development, AI/ML engineering, and cybersecurity. Passionate about building secure, scalable systems and uncovering data-driven insights.",
-    detailedBio: "I am a graduate in Computer Science & Engineering with a specialization in Data Science from Vaagdevi College of Engineering. My core expertise lies at the intersection of robust web application development, intelligence-driven AI/ML, and proactive cybersecurity practices. I specialize in designing and engineering secure digital ecosystems—ranging from real-time ML-powered threat classification systems to client-side zero-knowledge encrypted sharing networks. Driven by a deep curiosity about data and a strict adherence to secure software methodologies, I aim to build systems that are not only performant and intelligent but inherently secure.",
+    detailedBio: "I am a graduate in Computer Science & Engineering with a specialization in Data Science from Vaagdevi College of Engineering. My core expertise lies at the intersection of robust web application development, intelligence-driven AI/ML, and proactive cybersecurity practices. I specialize in designing and engineering secure digital ecosystems ranging from real-time ML-powered threat classification systems to client-side zero-knowledge encrypted sharing networks. Driven by a deep curiosity about data and a strict adherence to secure software methodologies, I aim to build systems that are not only performant and intelligent but inherently secure.",
     strengths: [
       "Full-Stack Web Engineering",
       "AI & Machine Learning Pipelines",
@@ -108,62 +108,35 @@ export const portfolioData: PortfolioData = {
   skills: [
     {
       title: "Programming Languages",
-      skills: [
-        { name: "Python", level: 90 },
-        { name: "JavaScript (ES6+)", level: 85 },
-        { name: "C Language", level: 60 },
-        { name: "HTML5 & CSS3", level: 95 }
-      ]
+      skills: ["Python", "JavaScript (ES6+)", "C Language", "HTML5 & CSS3"]
     },
     {
       title: "Frameworks & Runtimes",
-      skills: [
-        { name: "Node.js", level: 85 },
-        { name: "Express.js", level: 80 },
-        { name: "FastAPI", level: 85 },
-        { name: "Bootstrap / Tailwind CSS", level: 90 }
-      ]
+      skills: ["Node.js", "Express.js", "FastAPI", "Bootstrap"]
     },
     {
       title: "Databases & Storage",
-      skills: [
-        { name: "MySQL", level: 85 },
-        { name: "SQLite", level: 80 },
-        { name: "MongoDB", level: 65 }
-      ]
+      skills: ["MySQL", "SQLite", "MongoDB"]
     },
     {
       title: "AI / ML & Data Analytics",
-      skills: [
-        { name: "Machine Learning (Supervised/Unsupervised)", level: 85 },
-        { name: "Data Science & Feature Engineering", level: 80 },
-        { name: "Microsoft Power BI", level: 90 },
-        { name: "Power Query (ETL)", level: 85 }
-      ]
+      skills: ["Machine Learning (Supervised/Unsupervised)", "Data Science & Feature Engineering", "Microsoft Power BI"]
     },
     {
       title: "Cybersecurity & Web Tools",
-      skills: [
-        { name: "Burp Suite (Web Pentesting)", level: 75 },
-        { name: "Nmap (Network Scanning)", level: 70 },
-        { name: "Postman (API Testing)", level: 90 },
-        { name: "OWASP Top 10 Principles", level: 80 }
-      ]
+      skills: ["Burp Suite (Web Pentesting)", "Nmap (Network Scanning)", "Postman (API Testing)", "OWASP Top 10 Principles"]
+    },
+    {
+      title: "Blockchain & Web3",
+      skills: ["Blockchain Fundamentals", "Smart Contracts (Solidity)"]
     },
     {
       title: "Software Testing & QA",
-      skills: [
-        { name: "Manual Testing", level: 85 },
-        { name: "API & Integration Testing", level: 80 },
-        { name: "Automation Testing", level: 75 }
-      ]
+      skills: ["Manual Testing", "API & Integration Testing", "Automation Testing"]
     },
     {
       title: "Developer Tools & DevOps",
-      skills: [
-        { name: "Git / GitHub", level: 90 },
-        { name: "Docker", level: 75 }
-      ]
+      skills: ["Git / GitHub", "Docker", "Linux"]
     }
   ],
   projects: [

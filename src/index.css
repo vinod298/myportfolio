@@ -845,30 +845,26 @@ html.dark .timeline-bullets li::before {
   margin-bottom: 1rem;
 }
 
-.skill-item {
-  margin-bottom: 1rem;
-}
-
-.skill-info {
+.skills-grid {
   display: flex;
-  justify-content: space-between;
-  font-size: 0.875rem;
-  margin-bottom: 0.25rem;
+  flex-wrap: wrap;
+  gap: 0.75rem;
 }
 
-.progress-track {
-  width: 100%;
-  height: 8px;
+.skill-badge-item {
+  padding: 0.5rem 1rem;
   background-color: var(--bg-alt);
+  border: 1px solid var(--border-color);
   border-radius: 9999px;
-  overflow: hidden;
+  font-size: 0.875rem;
+  transition: all var(--transition-speed) ease;
 }
 
-.progress-fill {
-  height: 100%;
-  background: linear-gradient(to right, var(--color-primary), var(--color-secondary));
-  border-radius: 9999px;
-  transition: width 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+.skill-badge-item:hover {
+  border-color: var(--color-primary);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+  background-color: var(--bg-secondary);
 }
 
 /* Projects grid and cards */

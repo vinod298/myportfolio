@@ -89,26 +89,12 @@ export function Skills() {
                 {category.title}
               </h3>
               
-              <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
+              <div className="skills-grid">
                 {category.skills.map((skill) => (
-                  <div key={skill.name} className="skill-item">
-                    <div className="skill-info">
-                      <span style={{ fontWeight: 500 }}>
-                        {skill.name}
-                      </span>
-                      <span style={{ fontFamily: 'var(--font-mono)' }}>
-                        {skill.level}%
-                      </span>
-                    </div>
-                    {/* Progress Bar Container */}
-                    <div className="progress-track">
-                      <motion.div
-                        initial={{ width: 0 }}
-                        whileInView={{ width: `${skill.level}%` }}
-                        viewport={{ once: true }}
-                        className="progress-fill"
-                      ></motion.div>
-                    </div>
+                  <div key={skill} className="skill-badge-item">
+                    <span style={{ fontWeight: 500 }}>
+                      {skill}
+                    </span>
                   </div>
                 ))}
               </div>
