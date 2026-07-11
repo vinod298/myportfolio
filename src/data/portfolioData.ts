@@ -85,7 +85,7 @@ export const portfolioData: PortfolioData = {
     ],
     email: "iamvinodkumar92@gmail.com",
     phone: "+91 9347701796",
-    location: "Warangal, Telangana, India",
+    location: "Hyderabad, Telangana, India",
     github: "https://github.com/vinod298",
     linkedin: "https://linkedin.com/in/sabhavath-vinod-kumar",
     resumeUrl: "/sabhavath_vinod_kumar_resume.pdf",
